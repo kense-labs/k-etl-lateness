@@ -1,6 +1,6 @@
 # k-etl-lateness
 
-K0751 · 迟到数据修正 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0751 · 迟到数据修正 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 迟到数据修正路由器，依据水位线与允许迟到窗将事件分为准点(1)、可修正迟到(2)与超窗丢弃(3)并统计状态。
 
@@ -11,7 +11,7 @@ K0751 · 迟到数据修正 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import etl_lateness;`：
 
 ```sh
-k add kense-labs/k-etl-lateness --version "^0.1.0"
+k add kense-labs/k-etl-lateness --version "^0.1.1"
 k lock
 k audit
 ```
