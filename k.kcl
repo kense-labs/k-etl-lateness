@@ -1,6 +1,6 @@
 package {
     name = "etl_lateness"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K0751 K 迟到数据修正 (数据与存储 / 数据管道)"

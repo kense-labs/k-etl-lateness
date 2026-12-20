@@ -1,4 +1,4 @@
-namespace core;
+namespace etl_lateness_core;
 
 import std;
 
