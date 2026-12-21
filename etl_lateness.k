@@ -11,12 +11,12 @@ struct LateDecision {
     applied:    bool = false,
 }
 
-fn lateness_diagnostic(rc: i64) -> const u8[:] {
+inline fn lateness_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "negative allowed_lateness or watermark";
 }
 
-fn apply_late(ts: i64, wm: i64, allowed: i64) -> LateDecision {
+inline fn apply_late(ts: i64, wm: i64, allowed: i64) -> LateDecision {
     if wm < 0 || allowed < 0 || ts < 0 {
         return LateDecision { ok: false, rc: 1, class_code: 0, applied: false };
     }
